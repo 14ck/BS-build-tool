@@ -1,0 +1,4 @@
+# bs-build-tool: generated SD-card files (config.json can hold the access key)
+bs-dist/
+# bs-build-tool: secrets
+bs-build.local.json

@@ -1,0 +1,21 @@
+{
+  "scripts": {
+    "build": "vite build",
+    "bs-build": "bs-build"
+  },
+  "bsBuild": {
+    "buildCommand": "npm run build",
+    "distDir": "dist",
+    "outDir": "bs-dist",
+    "output": { "width": 1920, "height": 1080 },
+    "startDelayMs": 10000,
+    "virtualKeyboard": false,
+    "inspector": false,
+    "insecureHttps": true,
+    "config": {
+      "coreIp": "10.0.0.5",
+      "redundantCoreIp": "",
+      "secure": true
+    }
+  }
+}

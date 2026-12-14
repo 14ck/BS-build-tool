@@ -1,24 +1,35 @@
 {
   "name": "bs-build-tool",
-  "version": "1.0.1",
-  "description": "A build tool for copying and renaming HTML files",
+  "version": "2.0.0-beta.0",
+  "description": "Turns a built single-page web UI into the files for a BrightSign player's SD card: index.html and assets, config.json and autorun.brs, no BrightAuthor needed",
   "main": "index.js",
   "bin": {
     "bs-build": "index.js"
   },
-  "config": {
-    "filename": "index.html",
-    "newfile": "alngassguid"
+  "files": [
+    "index.js",
+    "lib/",
+    "templates/",
+    "docs/",
+    "examples/",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
   },
   "scripts": {
-    "bs-build": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "keywords": [
-    "build",
-    "html",
-    "copy",
-    "rename"
+    "brightsign",
+    "autorun",
+    "sd-card",
+    "html5",
+    "signage",
+    "touch-panel",
+    "q-sys",
+    "qrwc",
+    "build"
   ],
   "author": "Jackb",
   "license": "MIT",
